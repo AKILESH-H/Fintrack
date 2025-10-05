@@ -1,0 +1,13 @@
+import tkinter as tk
+home = tk.Tk()
+home.title("Fintrack")
+width = home.winfo_screenwidth()
+height = home.winfo_screenheight()
+home.geometry(f"{width}x{height}+0+0")
+home.config(bg="#CDA1FF")
+dash = tk.Frame(home, width=350, height=800, background="#864FC5")
+dash.place(x=0, y=0)
+dash.pack_propagate(False)
+title_label = tk.Label(dash, text="FinTrack", font=("times new roman", 30, "bold"),background="#864FC5", foreground="#20055D", bd=4.5, relief="raised")
+title_label.pack(fill="x", pady=0)
+home.mainloop()
